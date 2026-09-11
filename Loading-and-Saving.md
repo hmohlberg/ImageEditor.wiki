@@ -1,6 +1,6 @@
 # Downloading the images
 ### Jülich
-Go to your personal area at [https://jubrain.fz-juelich.de/apps/bigbrainviewer/scripts/getImageForRepair.php](https://jubrain.fz-juelich.de/apps/bigbrainviewer/scripts/getImageForRepair.php) and klick on the down-arrow buttons.
+Go to your personal area at [https://jubrain.fz-juelich.de/apps/bigbrainviewer/scripts/getImageForRepair.php](https://jubrain.fz-juelich.de/apps/bigbrainviewer/scripts/getImageForRepair.php) and klick on the down-arrow button.
 ### Montreal
 `scp zealous://sdata/bigbrain/pm49692/tmp/pm3???o.png .`
 
@@ -21,3 +21,9 @@ Click on "Open history file", navigate to your projects folder and find the file
 ## Save the current project
 ### GUI
 Click on "Save history as", navigate to your projects older and choose a name similar to `pm4711o.json`.
+
+# Uploading the project files
+## Jülich
+Go to your personal area at [https://jubrain.fz-juelich.de/apps/bigbrainviewer/scripts/getImageForRepair.php](https://jubrain.fz-juelich.de/apps/bigbrainviewer/scripts/getImageForRepair.php) and klick on the matching up-arrow button.
+## Montreal
+?
