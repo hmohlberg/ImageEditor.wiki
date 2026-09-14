@@ -2,7 +2,20 @@
 
 ## Free selection
 
+* Create new Lasso: Lets your create a new Layer by drawing a lasso-like form.
+
 ## Polygon
+
+* Index: Select one of the previously created Polygons
+* Create new Polygon: Create a new Polygon, then click on the image to add points to the Polygon
+* Operation Mode: 
+  * Move Polygon Point: Drag & Drop an existing point of the selected Polygon
+  * Add new Polygon Point: Add a new point to the selected Polygon
+  * Delete Polygon Poont: Double Click on a point to remove it from the selected Polygon
+  * Translate Polygon: Move the selected Polygon as a whole
+  * Smooth Polygon: Smooth the angles of the selected Polygon to a rounder shape
+  * Delete Polygon: Delete all points of the selected Polygon
+* Create new polygon layer: Create a new Layer based on the selected Polygon
 
 # Layer editing
 
