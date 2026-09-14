@@ -5,3 +5,4 @@ Here you will find a growing overview of the functions of the image editor for B
 Table of Content
 
  * [Loading and Saving](loading-and-saving)
+ * [Editing Images](Editing-Images)
