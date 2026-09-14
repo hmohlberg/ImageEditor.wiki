@@ -19,21 +19,35 @@
 
 # Layer editing
 
-## Selecting Layer
+* Selecting Layer
 
-If you created a [new Layer](#create) it is automatically selected. If you need to edit an existing Layer you can select it from the dropdown-menu or from the [History](#history) tab.
+  If you created a [new Layer](#create) it is automatically selected. If you need to edit an existing Layer you can select it from the dropdown-menu or from the [History](#history) tab.
 
-## Translate
+* Translate
 
-## Rotate
+  Drag & Drop to move the layer around.
 
-## Scale
+* Rotate
 
-## Mirror
+  Rotate the selected layer. Either drag & drop with the mouse or use the textbox at the top to edit the angle.
 
-## Perspective
+* Scale
 
-## Cage Warp
+  Scale the selected layer. Click on one of the dots and drag to change the scale or enter values for X/Y direction in the text boxes.
+
+* Mirror
+
+  Mirror the selected layer in the vertical or horizontal direction. Selected the desired element in the drop-down menu and click on apply.
+
+* Perspective
+
+  Change the perspective of the selected layer. Double click the image and drag & drop the corners of the layer.
+
+* Cage Warp
+
+  Drag & Drop the points to morph the selected layer.
+
+  * Cage control points: Add/Remove points to the grid
 
 # History
 
