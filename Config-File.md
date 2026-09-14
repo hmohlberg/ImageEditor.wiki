@@ -1,5 +1,6 @@
 # config.ini
-`
+
+~~~
 [Lasso]
 color=red
 width=3
@@ -37,4 +38,4 @@ windowSize=default
 cursorSize=0
 cursorFillColor=#66FF0000
 cursorBorderColor=yellow
-`
+~~~
