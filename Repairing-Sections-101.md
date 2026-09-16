@@ -12,4 +12,4 @@
    
 1. As the last step fine tune the layer with Transformation. In general it is better to have a few pixel overlapp than a few pixels gap. If you hold [Strg] or [Alt] while left clicking on the layer you will get a visual help to detemine the amount of overlapp.
    
-1. Don't forget to [save](#safe) your project! 
+1. Don't forget to [save and upload](Loading-and-Saving#saving) your project! 
