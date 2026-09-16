@@ -7,3 +7,4 @@ Table of Content
  * [Loading and Saving](loading-and-saving)
  * [Editing Images](Editing-Images)
  * [Config File](Config-File)
+ * [Repairing Sections 101](Repairing-Sections-101)
