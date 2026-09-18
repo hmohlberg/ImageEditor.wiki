@@ -13,7 +13,7 @@ Click on 'Open' in the top left, load an image from your files or a smaple image
 * 'Fit': Zoom out to fit image into your current window
 <img width="1200"  alt="image" src="https://github.com/user-attachments/assets/0d524198-2955-4a36-8a37-af01ddb5ce3e" />
 
-<img width="1200" height="245" alt="image" src="https://github.com/user-attachments/assets/8921ec2d-3af8-4455-bde8-295edb983e83" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/8921ec2d-3af8-4455-bde8-295edb983e83" />
 
 
 ## Create your first layer
