@@ -2,15 +2,20 @@
 
 
 ## 1. Load image
-Click on "Open" in the top left, load an image from your files or a smaple image, e.g., /ImageEditor/samples/images/pm2382o.png
+Click on 'Open' in the top left, load an image from your files or a smaple image, e.g., /ImageEditor/samples/images/pm2382o.png
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/057d05c4-e762-4f9b-8036-d17f928bc777" />
 
 
 ## 2. Zoom and Pan
 * Zoom in and out with your mouse wheel
 * Shift your image view with Shift + Left Mouse button
-* 1:1: Zoom into your image's resolution with the 1:1 button in top menu row
-* Fit: Zoom out to fit image into your current window
+* '1:1': Zoom into your image's resolution with the 1:1 button in top menu row
+* 'Fit': Zoom out to fit image into your current window
 <img width="1200"  alt="image" src="https://github.com/user-attachments/assets/0d524198-2955-4a36-8a37-af01ddb5ce3e" />
+
+## Create your first layer
+* Selecting 'Free selection' changes the according menu on the right
+* Select 'Create new lasso'
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/0f0c059c-8e2e-4442-b2f6-6339fac8051b" />
 
 
