@@ -16,11 +16,23 @@ Click on 'Open' in the top left, load an image from your files or a smaple image
 
 
 ## Create your first layer
+
+### Lasso
+
 * Selecting 'Free selection' changes the according menu on the right
 * Select 'Create new lasso'
+
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/0f0c059c-8e2e-4442-b2f6-6339fac8051b" />
+
 * Hold your left mouse button and draw around the image area you would like to edit
-* Release your mouse button when your are done. You have created your first layer, added to the list of layers in your Layer dock at the right
+* Release your mouse button when your are done. You have created your first layer, added to the list of layers in your 'Layers' dock at the right
+
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/6ea3f118-7c22-4698-a4e7-9fd577dd40fc" />
 
+### Polygon
+
+* Selecting 'Polygon' changes the according menu on the right
+* Select 'Create new polygon'
+
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/a6c6e928-e7d3-4ce3-a851-a327336598dc" />
 
