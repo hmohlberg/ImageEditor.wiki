@@ -3,7 +3,8 @@
 
 ## 1. Load image
 Click on "Open" in the top left, load an image from your files or a smaple image, e.g., /ImageEditor/samples/images/pm2382o.png
-<img width="655" alt="image" src="https://github.com/user-attachments/assets/21c627f0-e40a-4775-82a2-5062e22e5d75" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/057d05c4-e762-4f9b-8036-d17f928bc777" />
+
 
 ## 2. Zoom and Pan
 * Zoom in and out with your mouse wheel
