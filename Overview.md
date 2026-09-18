@@ -21,5 +21,6 @@ Click on 'Open' in the top left, load an image from your files or a smaple image
 * Selecting 'Free selection' changes the according menu on the right
 * Select 'Create new lasso'
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/0f0c059c-8e2e-4442-b2f6-6339fac8051b" />
+* Hold your left mouse button and draw around the image area you would like to edit
 
 
