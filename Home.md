@@ -4,6 +4,7 @@ Here you will find a growing overview of the functions of the image editor for B
 
 Table of Content
 
+ * [Overview](overview)
  * [Loading and Saving](loading-and-saving)
  * [Editing Images](Editing-Images)
  * [Config File](Config-File)
